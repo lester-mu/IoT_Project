@@ -1,0 +1,59 @@
+.sensor-dashboard {
+  color: white;
+  padding-bottom: 2rem;
+}
+
+.titulo {
+  font-size: 1.8rem;
+  color: #e0e0e0;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.sensor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.2rem;
+}
+
+.sensor-card {
+  color: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s ease-in-out;
+}
+
+.sensor-card:hover {
+  transform: scale(1.03);
+}
+
+.sensor-info h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.2rem;
+}
+
+.sensor-info .estado {
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.sensor-info .ultima {
+  font-size: 0.9rem;
+  opacity: 0.85;
+  margin-top: 0.4rem;
+}
+
+.monto {
+  font-weight: bold;
+  font-size: 1rem;
+  margin-top: 0.4rem;
+}
+
+button {
+  background-color: #222;
+  color: white;
+  border: 1px solid

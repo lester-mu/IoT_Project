@@ -1,0 +1,35 @@
+.asignaciones-container {
+  color: white;
+}
+
+.asignacion-form {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.asignacion-form select,
+.asignacion-form button {
+  padding: 0.6rem;
+  border-radius: 5px;
+  border: none;
+}
+
+.asignacion-form button {
+  background-color: #4caf50;
+  color: white;
+  cursor: pointer;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1px solid #444;
+  padding: 0.5rem;
+  text-align: left;
+}
